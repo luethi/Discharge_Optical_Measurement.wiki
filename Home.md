@@ -1,5 +1,5 @@
 #Welcome to the Discharge technology!
-_measure Discharge with Webcam or Smartphone_
+_Discharge with Webcam or Smartphone - free App_
 ______
 
 On these pages we explain to you how you can measure the discharge of a river, stream, furrow or channel with our image based 'Discharge' technology. The technology is based on imaging your river with either of:
