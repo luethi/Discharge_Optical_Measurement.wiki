@@ -1,4 +1,4 @@
-[What is the Discharge tool?](home)
+[Welcome to the 'Discharge' technology](home)
 
 [Choosing a site for App](choosing_site_app)
 
