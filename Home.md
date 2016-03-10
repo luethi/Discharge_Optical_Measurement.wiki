@@ -1,1 +1,4 @@
-Welcome to the Discharge_Optical_Measurement wiki!
+Discharge manual
+
+[setting up app site](setup_app_site)
+
