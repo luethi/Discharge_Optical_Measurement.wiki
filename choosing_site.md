@@ -6,6 +6,8 @@ ____
 
 ## Here is list of things to consider when choosing a site for a DischargeKeeper system:
 
+Beat: group in app things and then discahrge keeper only things
+
 1. Is the river section at your site reasonable straight?
 2. By your own eyes, do you see which way the river is flowing at the particular site? If you are not sure if the visual signal from the surface is strong enough, take a recording for only 5sec with any digital imaging device, at a resolution 640x480 or better and send it to [photrack](mailto:info@photrack.ch).
 3. Does the river section have a reasonable well defined cross-section? One that you can also measure?
