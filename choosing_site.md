@@ -1,5 +1,7 @@
 # Choosing a site for Discharge App
 
+____
+
 # Choosing a site for Discharge Keeper
 
 ## Here is list of things to consider when choosing a site for a DischargeKeeper system:
