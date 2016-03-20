@@ -2,6 +2,9 @@
 
 ## Markers
 
+have good x dir markers
+bee sure where the cross section fits into marker meas.
+
 ## DischargeKeeper only
 
 ### Camera
