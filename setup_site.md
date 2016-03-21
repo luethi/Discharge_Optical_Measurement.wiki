@@ -1,5 +1,7 @@
 # Setting up a Discharge site
 
+## Markers
+
 Both, the Discharge App and the DischargeKeeper need to know where your camera is located and how much it is zooming into the scene. For the app this is done via 4 markers, 2 on each side of the river. The rest is done via additional smartphone senors. 
 
 For the DischargeKeeper it is enough to have 2 permanent markers on the far shore and to know the exact camera position.
@@ -12,9 +14,22 @@ Very often it is a good solution to spray or paint the markers onto the wall or 
 
 SUPPORTING FIGURE
 
-## Markers
+To measure in the markers position, there are essentially three options, explained below. The coordinate system that is used for Discharge App and DischargeKeeper is always the follwoing. x: parallel to streamwise direction, looked from the camera x is going from left to right. y: spanwise direction accross the river starting from the camera. z: vertical, from bottom into the sky.
 
-For the app 4 reference markers are needed with know coordinates.2 markers need to be on the fat shorline and 2 markers on the shore line close to the 
+### markers on a horizontal plane
+
+The markers have a known distance to a regular profile (rectangle, parabolic, semicircle, trapezoidal)
+
+SUPPORTING FIGURE
+
+### Inter distance of markers
+
+The markers inter distances can be measured somehow and the position to a regular (rectangle, parabolic, semicircle, trapezoidal) channel shape can be given
+
+### Free situation
+
+Both the markers and the crosssectional profile are free, i.e. the x,y,z positions of the markers need to be measured as well as the y,z cross sectional profile
+
 
 have good x dir markers
 bee sure where the cross section fits into marker meas.
