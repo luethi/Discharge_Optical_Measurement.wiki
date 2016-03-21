@@ -10,7 +10,7 @@ The markers should be positioned on the outer corners of your view, but not too 
 
 The markers should be permanent, visible in different light conditions and vandalism proof. The first points are technical, but the last one is very much dependent on the local constext. As a rule of thumb we have learned that the community should know what these markers are used for, and better even the community should be involved.
 
-Very often it is a good solution to spray or paint the markers onto the wall or rocks of the channel/furrow. If there is onyl earth the markers can be burried rocks, or poles, or cemented poles.
+Very often it is a good solution to spray or paint the markers onto the wall or rocks of the channel/furrow. If there is onyl earth the markers can be burried rocks, or poles, or cemented poles. As colors a good choice is some dark (black) background and some bright (white) clear feature, like a cross or a circle. The scale of the features can range from 5cm on a distance of 2m to 50cm on a distance of 20m.
 
 SUPPORTING FIGURE
 
@@ -44,7 +44,7 @@ A typical sequence for measuring markers with the Leica Disto can be as follows:
 
 1. choose a good point for the Leica tripod, ideally on a rock. From this point you should see poth waterlines and all markers (for DischargeKeeper also the camera position). None of the points should be lower than ca. 50deg below the horizontal, as this is the limit for the device.
 
-2. Shoot 2 points at the far shore right at the waterline, which are far apart and which are representing to a good degree the streamwise direction. Then shoot an additional 1-3 point along the waterline. 
+2. Shoot 2 points at the far shore right at the waterline, which are far apart and which are representing to a good degree the streamwise direction. Shoot first the let point and then the right point. Then shoot an additional 1-3 point along the waterline. 
 
 3. Shoot all marker positions
 
@@ -56,14 +56,16 @@ A typical sequence for measuring markers with the Leica Disto can be as follows:
 
 7. To do all that we do not recommend to use the Leica App or the WLAN feature. It is not generally stable and can faile at random in the field. Use the USB wire fro data transmission AND DO THIS ON SITE for immediate verification. To process the Disto 3d_xxxx.dxf file use the script Disto2Markers or the built in function from the DischargeKeeper.
 
+The function Disto2Markers allows you to choose an intelligent offset for x,y,z. Generally you are free to choose whatever, but it has prooven convenient to stick with the locally existing frame of reference for y and z.
 
-## DischargeKeeper only
+SUPPORTING FIGURE
 
-### Camera
+
+## Camera
 
 fps, need some app verification about frame rate, blame IP cams, but cheap
 
-### IR or LED beamer
+## IR or LED beamer
 
 ### PC+DischargeKeeper Software
 
