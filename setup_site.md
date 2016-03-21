@@ -38,9 +38,24 @@ We learned that the usage of a GPS system is generally not reliable. GPS and DPG
 
 In the 3d modus the Leica device takes the first two points to define the x direction. In the field the x directions generally is not obvious. Over the years we learned that best practice is to simply shoot a series of 3-5 points along the water line of the far shore. During analysis this set of point will show to what degree the chosen two points are representing the best estimate for the x direction.
 
+SUPPORTING FIGURE
 
+A typical sequence for measuring markers with the Leica Disto can be as follows:
 
-bee sure where the cross section fits into marker meas.
+1. choose a good point for the Leica tripod, ideally on a rock. From this point you should see poth waterlines and all markers (for DischargeKeeper also the camera position). None of the points should be lower than ca. 50deg below the horizontal, as this is the limit for the device.
+
+2. Shoot 2 points at the far shore right at the waterline, which are far apart and which are representing to a good degree the streamwise direction. Then shoot an additional 1-3 point along the waterline. 
+
+3. Shoot all marker positions
+
+4. Shoot the positions from which the crosssectional profile is defined.
+
+5. Shoot 2 positions at the closeby shore line right at the waterline.
+
+6. Shoot the camera position.
+
+7. To do all that we do not recommend to use the Leica App or the WLAN feature. It is not generally stable and can faile at random in the field. Use the USB wire fro data transmission AND DO THIS ON SITE for immediate verification. To process the Disto 3d_xxxx.dxf file use the script Disto2Markers or the built in function from the DischargeKeeper.
+
 
 ## DischargeKeeper only
 
