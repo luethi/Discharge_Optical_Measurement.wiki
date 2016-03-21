@@ -65,6 +65,8 @@ SUPPORTING FIGURE
 
 ## Setup Camera
 
+when multi views, when mulit cams!!!!
+
 fps, need some app verification about frame rate, blame IP cams, but cheap
 
 ## IR or LED beamer
