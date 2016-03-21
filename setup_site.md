@@ -1,5 +1,7 @@
 # Setting up a Discharge site
 
+app, keeper, multi view? how to choose.
+
 ## Placing Markers
 
 Both, the Discharge App and the DischargeKeeper need to know where your camera is located and how much it is zooming into the scene. For the app this is done via 4 markers, 2 on each side of the river. The rest is done via additional smartphone senors. 
