@@ -16,6 +16,10 @@ Very often it is a good solution to spray or paint the markers onto the wall or 
 
 SUPPORTING FIGURE
 
+### Special things for multi-view camera setups
+
+Essentially level view needs to be marked like normal, but for other views it is enough to have to additional points, such that together with level views they span a volume rather than only a plane. The camera internalt PTZ measures are then enough to determine the camera angles from within the DischargeKeeper (NOTE: NOT YET ACCOMPLISHED!!!)
+
 To measure in the markers position, there are essentially three options, explained below. The coordinate system that is used for Discharge App and DischargeKeeper is always the follwoing. x: parallel to streamwise direction, looked from the camera x is going from left to right. y: spanwise direction accross the river starting from the camera. z: vertical, from bottom into the sky.
 
 ## Measuring Markers 
@@ -58,7 +62,7 @@ A typical sequence for measuring markers with the Leica Disto can be as follows:
 
 6. Shoot the camera position.
 
-7. To do all that we do not recommend to use the Leica App or the WLAN feature. It is not generally stable and can faile at random in the field. Use the USB wire fro data transmission AND DO THIS ON SITE for immediate verification. To process the Disto 3d_xxxx.dxf file use the script Disto2Markers or the built in function from the DischargeKeeper.
+7. To do all that we do not recommend to use the Leica App or the WLAN feature. It is not generally stable and can faile at random in the field. Use the USB wire fro data transmission AND DO THIS ON SITE for immediate verification. To process the Disto 3d_xxxx.dxf file use the script Disto2Markers or the built in function (NOT YET ACCOMPLISHED) from the DischargeKeeper.
 
 The function Disto2Markers allows you to choose an intelligent offset for x,y,z. Generally you are free to choose whatever, but it has prooven convenient to stick with the locally existing frame of reference for y and z.
 
