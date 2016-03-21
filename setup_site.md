@@ -16,7 +16,7 @@ SUPPORTING FIGURE
 
 To measure in the markers position, there are essentially three options, explained below. The coordinate system that is used for Discharge App and DischargeKeeper is always the follwoing. x: parallel to streamwise direction, looked from the camera x is going from left to right. y: spanwise direction accross the river starting from the camera. z: vertical, from bottom into the sky.
 
-### Measuring Markers 
+## Measuring Markers 
 
 1. markers on a horizontal plane
 
@@ -32,7 +32,7 @@ The markers inter distances can be measured somehow and the position to a regula
 
 Both the markers and the crosssectional profile are free, i.e. the x,y,z positions of the markers need to be measured as well as the y,z cross sectional profile. The exact reference of the markers to the cross section is crucial, otherwise an exact determination of the water level will not be possible
 
-#### Measuring Markers with Leica Disto 910
+### Measuring Markers with Leica Disto 910
 
 Since the free situation is the most general, we will expand on it a bit more. We recommend to measure the marker position with a Laser device, like e.g. the Disto 910 by Leica. Using this device, which is still relatively cheap (2000$), allows to measure from one tripod position directly an arbitrary number of positions with their x,y,z coordinates. The triangulation is performed internally and for each measured point an image is stored for later reference.
 
@@ -63,11 +63,13 @@ The function Disto2Markers allows you to choose an intelligent offset for x,y,z.
 SUPPORTING FIGURE
 
 
-## Camera
+## Setup Camera
 
 fps, need some app verification about frame rate, blame IP cams, but cheap
 
 ## IR or LED beamer
 
-### PC+DischargeKeeper Software
+## PC+DischargeKeeper Software
+
+The DischargeKeeper Software
 
