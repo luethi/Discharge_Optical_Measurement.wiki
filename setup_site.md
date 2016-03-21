@@ -30,10 +30,16 @@ The markers inter distances can be measured somehow and the position to a regula
 
 Both the markers and the crosssectional profile are free, i.e. the x,y,z positions of the markers need to be measured as well as the y,z cross sectional profile. The exact reference of the markers to the cross section is crucial, otherwise an exact determination of the water level will not be possible
 
-Since the free situation is the most general, we will expand on it a bit more. We recommend to measure the marker position with a Laser device, like e.g. the Disto 910 by Leica. Using this device, which is still relatively cheap (2000$), allows to measure from one tripod position directly an arbitrary number of positions with their x,y,z coordinates. THe triangulation is performed internally.
+### Measuring Markers with Leica Disto 910
+
+Since the free situation is the most general, we will expand on it a bit more. We recommend to measure the marker position with a Laser device, like e.g. the Disto 910 by Leica. Using this device, which is still relatively cheap (2000$), allows to measure from one tripod position directly an arbitrary number of positions with their x,y,z coordinates. The triangulation is performed internally and for each measured point an image is stored for later reference.
+
+We learned that the usage of a GPS system is generally not reliable. GPS and DPGS are extreemly accurate O(mm), but only in ideal conditions. River sites however are generally NOT ideal for GPS measurements; very often there is metallic bridge, a gorge, a forest or other disturbing objects close by.
+
+In the 3d modus the Leica device takes the first two points to define the x direction. In the field the x directions generally is not obvious. Over the years we learned that best practice is to simply shoot a series of 3-5 points along the water line of the far shore. During analysis this set of point will show to what degree the chosen two points are representing the best estimate for the x direction.
 
 
-have good x dir markers
+
 bee sure where the cross section fits into marker meas.
 
 ## DischargeKeeper only
