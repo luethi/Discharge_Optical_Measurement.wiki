@@ -23,11 +23,11 @@ ____
 10. Do you have internet? If not, do you have reasonable GSM signal quality and strength, i.e. edge and better and 1/5 bars?
 
 ## Next steps:
-If you can answer all these questions with 'yes' please go to [Setting up a Discharge Site](setup_site).
+If you can answer all these questions with yes please go to [Setting up a Discharge Site](setup_site).
 
 If you are in doubt about some points, please contact a human @[photrack](mailto:info@photrack.ch).
 
-![GitHub Logo](https://github.com/luethi/discharge_manual/blob/master/img/comparison_letten.jpg)
+
 
 
 
