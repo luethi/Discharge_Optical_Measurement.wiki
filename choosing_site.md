@@ -1,9 +1,4 @@
-# Choosing a site for Discharge App
-
-____
-
 # Choosing a site for the Discharge Technology
-
 
 ## Points for Discharg App and DischargeKeeper
 
