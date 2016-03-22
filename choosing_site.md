@@ -12,7 +12,7 @@ ____
 2. By your own eyes, do you see which way the river is flowing at the particular site? If you are not sure if the visual signal from the surface is strong enough, take a recording for only 5sec with any digital imaging device, at a resolution 640x480 or better and send it to [photrack](mailto:info@photrack.ch).
 3. Does the river section have a reasonable well defined cross-section? One that you can also measure?
 4. Can you see the shore and can it be approximated as a planar surface? 
-5. Are there at least 2 natural features on the far shore line, or do you have away of creating artificial markers (spray, paint, etc.)?
+5. Are there at least 2 natural features on the far shore line, or do you have a way of creating artificial markers (spray, paint, etc.)?
 6. Will the camera not look at a too shallow angle onto the surface, >20deg from horizontal, and is the field of view not too far away, <100m (25m for app)?
 
 ### Points for DischargeKeeper only
