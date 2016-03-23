@@ -9,6 +9,8 @@
 5. Are there at least 2 natural features on the far shore line, or do you have a way of creating artificial markers (spray, paint, etc.)?
 6. Will the camera not look at a too shallow angle onto the surface, >20deg from horizontal, and is the field of view not too far away, <100m (25m for app)?
 
+Robin: Tabelle, welcher zoom level welche Distanz?
+
 ## Points for DischargeKeeper only
 
 7. Do you see of a way to mount a fixed camera on a house, or could you mount a mast?
