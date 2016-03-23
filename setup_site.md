@@ -22,6 +22,8 @@ SUPPORTING FIGURE
 
 Essentially level view needs to be marked like normal, but for other views it is enough to have to additional points, such that together with level views they span a volume rather than only a plane. The camera internalt PTZ measures are then enough to determine the camera angles from within the DischargeKeeper (NOTE: NOT YET ACCOMPLISHED!!!)
 
+**The Software DischargeKeeper allows to define where the views look and it produces the PTZ information that is fed automatically to the cameras.(NOTE: NOT YET ACCOMPLISHED!!!)**
+
 To measure in the markers position, there are essentially three options, explained below. The coordinate system that is used for Discharge App and DischargeKeeper is always the follwoing. x: parallel to streamwise direction, looked from the camera x is going from left to right. y: spanwise direction accross the river starting from the camera. z: vertical, from bottom into the sky.
 
 ## Measuring Markers 
