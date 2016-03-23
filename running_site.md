@@ -8,6 +8,8 @@ here comes all the stuff off Salvador
 
 ## configuring keeper site
 
+Robin:view chooser Wizzard, hommany, what zoom level. LEvel pixel/mm Kriterien
+
 Remember to double check the actual fps! Likely always with App...?
 
 actually, mirror looks excellent also for Letten keeper!
