@@ -75,6 +75,8 @@ SUPPORTING FIGURE
 
 ## Setup Camera
 
+Robin: Erfahrungswert Stromverbrauch Kameras, PTZ>bullet etc... Heizen, nicht heizen.
+
 when multi views, when mulit cams!!!!
 
 fps, need some app verification about frame rate, blame IP cams, but cheap
