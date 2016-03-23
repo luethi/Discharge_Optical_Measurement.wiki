@@ -4,7 +4,7 @@
 
 1. Is the river section at your site reasonable straight?
 
-Robin: App muss her von Anfang an.
+Robin: App muss her von Anfang an. App hat einen feasibility Knopf ->vektorfeld, angle < 20deg
 
 2. By your own eyes, do you see which way the river is flowing at the particular site? If you are not sure if the visual signal from the surface is strong enough, take a recording for only 5sec with any digital imaging device, at a resolution 640x480 or better and send it to [photrack](mailto:info@photrack.ch).
 3. Does the river section have a reasonable well defined cross-section? One that you can also measure?
