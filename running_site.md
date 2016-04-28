@@ -1,6 +1,7 @@
 # Running the Discharge App
 
 here comes all the stuff of the App, google play store, etc
+A good introduction could be a movie of the smartphone screen while running the discharge App. We can add a youtube link.
 
 # Running the Discharge Keeper
 
