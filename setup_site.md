@@ -56,19 +56,25 @@ A typical sequence for measuring markers with the Leica Disto can be as follows:
 
 1. choose a good point for the Leica tripod, ideally on a rock. From this point you should see poth waterlines and all markers (for DischargeKeeper also the camera position). None of the points should be lower than ca. 50deg below the horizontal, as this is the limit for the device.
 
-2. Shoot 2 points at the far shore right at the waterline, which are far apart and which are representing to a good degree the streamwise direction. Shoot first the let point and then the right point. Then shoot an additional 1-3 point along the waterline. 
+2. Shoot 2 points at the far shore right at the waterline, which are far apart and which are representing to a good degree the streamwise direction. Shoot first the LEFT point and then the RIGHT point. It is important! Then shoot an additional 3 points along the waterline. Make sure those waterline points are from a segment for which your crosssectional porfile is valied! 
 
 3. Shoot all marker positions
 
 4. Shoot the positions from which the crosssectional profile is defined.
 
-5. Shoot 2 positions at the closeby shore line right at the waterline.
+5. (if possible, it will greatly facilitate the next steps) Shoot 2 positions at the closeby shore line right at the waterline.
 
 6. Shoot the camera position.
 
 7. To do all that we do not recommend to use the Leica App or the WLAN feature. It is not generally stable and can faile at random in the field. Use the USB wire fro data transmission AND DO THIS ON SITE for immediate verification. To process the Disto 3d_xxxx.dxf file use the script Disto2Markers or the built in function (NOT YET ACCOMPLISHED) from the DischargeKeeper.
 
-The function Disto2Markers allows you to choose an intelligent offset for x,y,z. Generally you are free to choose whatever, but it has prooven convenient to stick with the locally existing frame of reference for y and z.
+The function Disto2Markers allows you to choose an intelligent offset for x,y,z. Generally you are free to choose whatever, but it has prooven convenient to stick with the locally existing frame of reference for y and z. Disto2Markers function allows you to choose 2 angles: rotatoin around z and rotation around y. z rotation may be necessary if you have measure from the other side than the camera will be looking. y rotation is necessary whenever the slopw is significantly different from 0 Deg.
+For the x,y,z offset PLEASE! use the following conventions:
+x: the camera x-pos will become 0.
+y: choose it such that the waterline points sit right on the cross sectional profile in the y-z plot
+z: choose it such that the waterline points have a z-coord equal to the official waterlevel, whatever reference that might have. 
+
+VERY IMPORTANT: Disto2Markers is iterative. After Disto2Coord, please run the DischargeKeeper with a movie taken at the same time as the calibration was made. See what the best method for level detection yields. This will be either 'mirror' or 'texture'. If the detected level is higher than the official value by dz, go back to Disto2Coords and subtract from the z-offset value dz, i.e. z_off_new=z_off - dz.
 
 SUPPORTING FIGURE
 
