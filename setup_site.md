@@ -56,7 +56,8 @@ A typical sequence for measuring markers with the Leica Disto can be as follows:
 
 1. choose a good point for the Leica tripod, ideally on a rock. From this point you should see poth waterlines and all markers (for DischargeKeeper also the camera position). None of the points should be lower than ca. 50deg below the horizontal, as this is the limit for the device.
 
-2. Shoot 2 points at the far shore right at the waterline, which are far apart and which are representing to a good degree the streamwise direction. Shoot first the LEFT point and then the RIGHT point. It is important! Then shoot an additional 3 points along the waterline. Make sure those waterline points are from a segment for which your crosssectional porfile is valied! 
+2. Shoot 2 points at the far shore right at the waterline, which are far apart and which are representing to a good degree the streamwise direction. Shoot first the LEFT point and then the RIGHT point. It is important! Then shoot an additional 3 points along the waterline. Make sure those waterline points are from a segment for which your crosssectional profile is valid! 
+NOTE: it is not always obvious how to choose such 2 reference points. So we have to consider to option to rotate our points around z-axis, after the Disto measurements.
 
 3. Shoot all marker positions
 
