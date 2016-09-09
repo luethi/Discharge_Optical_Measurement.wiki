@@ -6,4 +6,4 @@
 
 [Running the site](running_site)
 
-[Discharge.ch] (discharge)
+[Discharge.ch] (Discharge.ch)
