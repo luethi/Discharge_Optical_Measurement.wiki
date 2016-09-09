@@ -1,6 +1,6 @@
 The settings of a DischargeKeeper site are saved in a file with json format.
 
-[
+
   {
   "data_transfer":{
     "send_data_ftp": boolean
@@ -91,5 +91,4 @@ The settings of a DischargeKeeper site are saved in a file with json format.
     ]
     "pos_name": str() (camera postion name)
     "type": int()	(1=level, 2=velocity, 3=both)
-}
-]
+  }
