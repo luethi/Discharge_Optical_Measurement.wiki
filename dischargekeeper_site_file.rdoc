@@ -43,6 +43,7 @@ The settings of a DischargeKeeper site are saved in a file with json format.
     "distortion": [float(k1), float(k2)] (meters)
     "px_scale": float()  (meters)
     }
+  "camera_folder": "path/to/folder/where/camera/saves/videos"
   "markers_coordinates_image": [float(i1), float(i2), float(in), float(j1), float(j2), float(jn)] (pixels)
   "video_name": "/path/to/movie/file"
   "fps": float() 
