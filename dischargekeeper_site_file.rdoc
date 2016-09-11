@@ -45,7 +45,6 @@ The settings of a DischargeKeeper site are saved in a file with json format.
     }
   "camera_folder": "path/to/folder/where/camera/saves/videos"
   "markers_coordinates_image": [float(i1), float(i2), float(in), float(j1), float(j2), float(jn)] (pixels)
-  "video_name": "/path/to/movie/file"
   "fps": float() 
   "ip": str("ip,usr,pwd,camera_type")
   "markers_coordinates_world": [float(x1), float(x2), float(xn), float(y1), float(y2), float(yn), float(z1), float(z2), float(zn)] (meters)
@@ -89,7 +88,8 @@ The settings of a DischargeKeeper site are saved in a file with json format.
       "num_frames": int()
       "roi_velocity": [float(i1), ..., float(in), float(j1),..., float(jn)]
       }
-    ]
+     ]
     "pos_name": str() (camera postion name)
-    "type": int()	(1=level, 2=velocity, 3=both)
+    "type": int() (1=level, 2=velocity, 3=both)
+    "video_name": "/path/to/video/being/processed"
   }
