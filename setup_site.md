@@ -36,7 +36,7 @@ SUPPORTING FIGURE
 
 2. Inter distance of markers
 
-The markers inter distances can be measured somehow and the position to a regular (rectangle, parabolic, semicircle, trapezoidal) channel shape can be given
+The markers inter distances can be measured somehow and the position to a regular (rectangle, parabolic, semicircle, trapezoidal) channel shape can be given. The assumption is that y=0 is in the middle of the channel and all the markers are on the plane z=0.
 
 3. Free situation
 
