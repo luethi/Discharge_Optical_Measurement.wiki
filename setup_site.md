@@ -12,23 +12,23 @@ For the DischargeKeeper it is enough to have 2 permanent markers on the far shor
 
 The markers should be positioned on the outer corners of your view, but not too close, such that after small camera movements still all markers are visible.
 
-The markers should be permanent, visible in different light conditions and vandalism proof. The first points are technical, but the last one is very much dependent on the local constext. As a rule of thumb we have learned that the community should know what these markers are used for, and better even the community should be involved.
+The markers should be permanent, visible in different light conditions and vandalism proof. The first points are technical, but the last one is very much dependent on the local context. As a rule of thumb we have learned that the community should know what these markers are used for, and better even the community should be involved.
 
-Very often it is a good solution to spray or paint the markers onto the wall or rocks of the channel/furrow. If there is onyl earth the markers can be burried rocks, or poles, or cemented poles. As colors a good choice is some dark (black) background and some bright (white) clear feature, like a cross or a circle. The scale of the features can range from 5cm on a distance of 2m to 50cm on a distance of 20m.
+Very often it is a good solution to spray or paint the markers onto the wall or rocks of the channel/furrow. If there is only soil, the markers can be buried rocks, or poles, or cemented poles. As colours, a good choice is some dark (black) background and some bright (white) clear feature, like a cross or a circle. The scale of the features can range from 5cm on a distance of 2m to 50cm on a distance of 20m.
 
 SUPPORTING FIGURE
 
-### Special things for multi-view camera setups
+### Special things for multi-view camera set-ups
 
-Essentially level view needs to be marked like normal, but for other views it is enough to have to additional points, such that together with level views they span a volume rather than only a plane. The camera internalt PTZ measures are then enough to determine the camera angles from within the DischargeKeeper (NOTE: NOT YET ACCOMPLISHED!!!)
+Essentially level view needs to be marked like normal, but for other views it is enough to have to additional points, such that together with level views they span a volume rather than only a plane. The camera internal PTZ measures are then enough to determine the camera angles from within the DischargeKeeper (NOTE: NOT YET ACCOMPLISHED!!!)
 
 **The Software DischargeKeeper allows to define where the views look and it produces the PTZ information that is fed automatically to the cameras.(NOTE: NOT YET ACCOMPLISHED!!!)**
 
-To measure in the markers position, there are essentially three options, explained below. The coordinate system that is used for Discharge App and DischargeKeeper is always the follwoing. x: parallel to streamwise direction, looked from the camera x is going from left to right. y: spanwise direction accross the river starting from the camera. z: vertical, from bottom into the sky.
+To measure in the markers position, there are essentially three options, explained below. The coordinate system that is used for Discharge App and DischargeKeeper is always the followoing. x: parallel to streamwise direction, looked from the camera x is going from left to right. y: spanwise direction across the river starting from the camera. z: vertical, from bottom into the sky.
 
 ## Measuring Markers 
 
-1. markers on a horizontal plane
+1. Markers on a horizontal plane
 
 The markers have a known distance to a regular profile (rectangle, parabolic, semicircle, trapezoidal)
 
