@@ -3,6 +3,7 @@ The settings of a DischargeKeeper site are saved in a file with json format.
 
   {
   "data_transfer":{
+    "data_format": str(zrxp)
     "send_data_ftp": boolean
     "send_image_ftp": boolean
     "send_video_ftp": boolean
