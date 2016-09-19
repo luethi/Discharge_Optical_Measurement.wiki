@@ -7,9 +7,9 @@ The settings of a DischargeKeeper site are saved in a file with json format.
     "send_data_ftp": boolean
     "send_image_ftp": boolean
     "send_video_ftp": boolean
-    "ftp_data": str(address,usr,pwd,subfolder)
-    "ftp_image": str(address,usr,pwd,subfolder)
-    "ftp_video": str(address,usr,pwd,subfolder)
+    "ftp_data": [str(address), str(usr), str(pwd), str(subfolder)]
+    "ftp_image": [str(address), str(usr), str(pwd), str(subfolder)]
+    "ftp_video": [str(address), str(usr), str(pwd), str(subfolder)]
     "send_to_discharge": boolean
     "send_data_period": int() seconds
     "send_image_period": int() seconds
