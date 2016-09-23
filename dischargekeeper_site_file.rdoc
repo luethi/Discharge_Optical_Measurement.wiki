@@ -63,7 +63,6 @@ The settings of a DischargeKeeper site are saved in a file with json format.
       "use_position": boolean
       "use_orientation": boolean
       "use_distortion": boolean
-      "correct_distortion": boolean
       "pixel_scale": float() (meters)
       "distortion_boundaries":{
          "k1":[float(start_k1), float(min_K1), float(max_K1)],
