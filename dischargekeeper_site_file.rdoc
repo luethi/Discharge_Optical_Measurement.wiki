@@ -48,7 +48,7 @@ The settings of a DischargeKeeper site are saved in a file with json format.
   "camera_information": str("ip,usr,pwd,camera_type")
   "fps": float() 
   "image_resolution": [int(j), int(i)]
-  "markers_coordinates_image": [float(i1),... , float(in), float(j1),... , float(jn)] (pixels)
+  "markers_coordinates_image": [float(j1), float(i1),..., float(jn), float(in)] (pixels)
   "markers_coordinates_world": [float(x1),... , float(xn), float(y1),... , float(yn), float(z1),...float(zn)] (meters)
   "markers_descriptors": {
     "scaling": 0
