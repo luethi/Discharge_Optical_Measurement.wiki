@@ -60,6 +60,11 @@ The settings of a DischargeKeeper site are saved in a file with json format.
       "distortion": [float(k1), float(k2)] (value to be used if correct_distortion set to True)
       "position": [float(x), float(y), float(z)] (meters, measured camera position)
       "orientation": [float(ang_x), float(ang_y), float(ang_z)] (radians, measured camera orientation)
+      "omega_boundaries": {
+          "omega_x": [float(start_omega_x), float(min_omega_x), float(max_omega_x)],
+          "omega_y": [float(start_omega_y), float(min_omega_y), float(max_omega_y)],
+          "omega_z": [float(start_omega_z), float(min_omega_z), float(max_omega_z)]
+           }
       "use_position": boolean
       "use_orientation": boolean
       "use_distortion": boolean (False: k1, k2 are estimated using "distortion_boundaries", True: use values in "distortion")
