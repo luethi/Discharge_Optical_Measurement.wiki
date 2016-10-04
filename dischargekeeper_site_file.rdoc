@@ -25,7 +25,7 @@ The settings of a DischargeKeeper site are saved in a file with json format.
   "measurement_interval": int() seconds 		
   "path_wf": "/path/to/working_folder"
   "profile": {
-    "free_params": [float(y1), float(z1), float(y2), float(z2),..., float(yn), float(zn)]
+    "free_params": [float(y1),..., float(yn), float(z1),... , float(zn)]
     "roughness": float()
     "type": "FREE"
     }
