@@ -8,4 +8,4 @@
 
 [Discharge.ch](discharge_ch)
 
-[DK site file](dischargekeeper_site_file)
+[DK site file v0.0.1](dk_site_file_v0.0.1)
