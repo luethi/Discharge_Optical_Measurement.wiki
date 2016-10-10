@@ -14,13 +14,16 @@
     "ring_memory_period": int() days
     }
   "discharge_curve": {
-    "model": "Q-h pairs"
-    "parameters": [float(q1), float(h1), ..., float(qn, float(hn)]
-    }
+    "type": "cubic",
+    "parameters": [cubic, quadratic, linear, constant]
+  },
   "latitude": float()
   "longitude": float()
   "measurement_interval": int() seconds 		
   "path_wf": "/path/to/working_folder"
+  "plausibility":{
+     "
+
   "profile": {
     "free_params": [float(y1),..., float(yn), float(z1),... , float(zn)]
     "roughness": float()
