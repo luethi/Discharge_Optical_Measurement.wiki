@@ -22,8 +22,8 @@
   "measurement_interval": int() seconds 		
   "path_wf": "/path/to/working_folder"
   "plausibility":{
-     "
-
+     "velocity_max": float() (m/s)
+     "distance": float() (%) how far can be the calculated discharge from the rating curve for a given h
   "profile": {
     "free_params": [float(y1),..., float(yn), float(z1),... , float(zn)]
     "roughness": float()
