@@ -25,7 +25,7 @@
      "velocity_max": float() (m/s)
      "distance": float() (%) how far can be the calculated discharge from the rating curve for a given h
   }
-  "use_plausibility": bolean
+  "use_plausibility": boolean
   "profile": {
     "free_params": [float(y1),..., float(yn), float(z1),... , float(zn)]
     "roughness": float()
