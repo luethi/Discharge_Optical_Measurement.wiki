@@ -48,7 +48,6 @@
     "px_scale": float()  (meters)
     }
   "camera_folder": "path/to/folder/where/camera/saves/videos"
-  "camera_information": str("ip,usr,pwd,camera_type")
   "fps": float() 
   "image_resolution": [int(i), int(j)] (height, width)
   "markers_coordinates_image": [float(i1),... , float(in), float(j1),... , float(jn)] (pixels)
