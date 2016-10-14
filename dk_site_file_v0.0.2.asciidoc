@@ -1,15 +1,17 @@
   {
   "data_transfer":{
     "data_format": str(zrxp)
-    "send_data_ftp": boolean
-    "send_image_ftp": boolean
-    "send_video_ftp": boolean
+    "discharge_token": str()
     "ftp_data": [str(address), str(usr), str(pwd), str(subfolder)]
     "ftp_image": [str(address), str(usr), str(pwd), str(subfolder)]
     "ftp_video": [str(address), str(usr), str(pwd), str(subfolder)]
-    "send_to_discharge": boolean
+    "post_to_discharge": boolean
+    "post_discharge_period": int() seconds
+    "send_data_ftp": boolean
     "send_data_period": int() seconds
+    "send_image_ftp": boolean
     "send_image_period": int() seconds
+    "send_video_ftp": boolean
     "send_video_period": int() seconds
     "ring_memory_period": int() days
     }
