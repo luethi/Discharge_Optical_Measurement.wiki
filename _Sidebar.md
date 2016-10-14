@@ -11,3 +11,5 @@
 [DK site file v0.0.1](dk_site_file_v0.0.1)
 
 [DK site file v0.0.2](dk_site_file_v0.0.2)
+
+[DK site file v0.0.3](dk_site_file_v0.0.3)
