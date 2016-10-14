@@ -38,6 +38,7 @@
   "discharge_keeper_id": str()
   "name": str()
   }
+"run_from_ftp": boolean
 "type": 1 (1=discharge station)
 "version": str(0.0.3)
 }
