@@ -2,6 +2,7 @@
 "data_transfer":{
   "data_format": str(zrxp)
   "discharge_token": str()
+  "discharge_utc": str(+0200)
   "ftp_camera": [str(address), str(usr), str(pwd), str(subfolder)]
   "ftp_data": [str(address), str(usr), str(pwd), str(subfolder)]
   "ftp_image": [str(address), str(usr), str(pwd), str(subfolder)]
