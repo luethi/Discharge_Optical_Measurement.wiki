@@ -3,10 +3,10 @@
   "data_format": str(zrxp)
   "discharge_token": str()
   "discharge_utc": str(+0200)
-  "ftp_camera": [str(address), str(usr), str(pwd), str(subfolder)]
-  "ftp_data": [str(address), str(usr), str(pwd), str(subfolder)]
-  "ftp_image": [str(address), str(usr), str(pwd), str(subfolder)]
-  "ftp_video": [str(address), str(usr), str(pwd), str(subfolder)]
+  "ftp_camera": str(address, usr, pwd, subfolder)
+  "ftp_data": str(address, usr, pwd, subfolder)
+  "ftp_image": str(address, usr, pwd, subfolder)
+  "ftp_video": str(address, usr, pwd, subfolder)
   "post_to_discharge": boolean
   "post_to_discharge_period": int() seconds
   "send_data_ftp": boolean
